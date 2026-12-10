@@ -1,0 +1,27 @@
+# Arduino temporary files
+*.tmp
+*.temp
+
+# Arduino build output
+build/
+dist/
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Backup files
+*.bak
+*.old

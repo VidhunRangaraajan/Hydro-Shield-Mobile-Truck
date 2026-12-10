@@ -11,4 +11,4 @@ Blynk
 ESP8266WiFi
 
 # Hardware Requirements
-Enter components hear
+Components requited asper the circuit given.
